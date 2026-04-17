@@ -6,7 +6,7 @@ class Plugin {
     }
 
     patchConfig(e) {
-        e.options.compareUrl = e.project.mml.compareUrl || this.userConfig.compareUrl || 'http://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png';
+        e.options.compareUrl = e.project.mml.compareUrl || this.userConfig.compareUrl || 'https://tile.openstreetmap.org/{z}/{x}/{y}.png';
     }
 }
 
